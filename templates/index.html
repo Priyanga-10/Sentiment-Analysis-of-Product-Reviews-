@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sentiment Analysis</title>
+</head>
+<body>
+  <h2>Product Review Sentiment Analyzer</h2>
+
+  <form action="/predict" method="post">
+    <textarea name="review" placeholder="Enter your review here..." rows="5" cols="50"></textarea><br>
+    <input type="submit" value="Predict Sentiment">
+  </form>
+
+  {% if prediction %}
+    <h3>Predicted Sentiment: {{ prediction }}</h3>
+    <p>Review: {{ review }}</p>
+  {% endif %}
+</body>
+</html>
